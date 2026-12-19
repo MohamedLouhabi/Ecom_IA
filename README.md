@@ -6,11 +6,10 @@ The platform combines a clean shopping experience with AI-powered assistance, ma
 
 ---
 
-## 📸 Preview
+##  Preview
 
-> Add screenshots or a demo GIF here.
+https://ecom-ia-ashy.vercel.app/
 
-![Homepage](public/preview-home.png)
 
 ---
 
